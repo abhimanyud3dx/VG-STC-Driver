@@ -36,6 +36,10 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="ReadMe.txt" />
+    <None Include="raptor_firmware.img" />
+    <None Include="FalconFW.bin" />
+    <None Include="FalconPlus_FW.bin" />
+    <None Include="Heron_Ext_FW.bin" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Device.c" />
@@ -47,6 +51,7 @@
     <ClInclude Include="Driver.h" />
     <ClInclude Include="Trace.h" />
     <ClInclude Include="Queue.h" />
+    <ClInclude Include="tvcam_core.h" />
   </ItemGroup>
   <ItemGroup>
     <Inf Include="WinVgStc.inf" />
