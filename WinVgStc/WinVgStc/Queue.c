@@ -113,7 +113,9 @@ Return Value:
                 "%!FUNC! Queue 0x%p, Request 0x%p OutputBufferLength %d InputBufferLength %d IoControlCode %d", 
                 Queue, Request, (int) OutputBufferLength, (int) InputBufferLength, IoControlCode);
 
-    WdfRequestComplete(Request, STATUS_SUCCESS);
+    // No IOCTLs are defined for this driver; firmware upload
+    // happens automatically on device arrival (see Device.c).
+    WdfRequestComplete(Request, STATUS_INVALID_DEVICE_REQUEST);
 
     return;
 }
